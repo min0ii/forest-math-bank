@@ -12,7 +12,7 @@ export default function Header({ viewer, onSignOut }: { viewer: Viewer | null; o
     const on = path === href
     return (
       <Link href={href}
-        className={`text-xs px-3 py-1.5 rounded-full font-medium transition-colors ${on ? 'bg-violet-600 text-white' : 'bg-violet-50 text-violet-700 hover:bg-violet-100'}`}>
+        className={`text-xs px-3 py-1.5 rounded-full font-medium transition-colors ${on ? 'bg-emerald-700 text-white' : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100'}`}>
         {label}
       </Link>
     )
@@ -22,7 +22,7 @@ export default function Header({ viewer, onSignOut }: { viewer: Viewer | null; o
       <div className="mx-auto max-w-3xl px-4 py-3 flex items-center gap-3">
         <Link href="/" className="flex items-center gap-2 hover:opacity-75 transition-opacity">
           <LogoIcon size={28} icon={15} rounded="rounded-lg" />
-          <span className="text-sm font-bold text-slate-800">포레스트 매스 <span className="text-violet-600">기출 해설</span></span>
+          <span className="text-sm font-bold text-slate-800">포레스트 매스 <span className="text-emerald-700">기출 해설</span></span>
         </Link>
         {viewer?.role === 'teacher' && (
           <nav className="hidden sm:flex items-center gap-1.5 ml-2">

@@ -16,8 +16,8 @@ button { cursor: pointer; }
 button:disabled { cursor: not-allowed; }
 
 /* 브랜드 보라 그라데이션 (버튼·로고) */
-.brand-gradient { background: linear-gradient(135deg, #7c3aed, #6d28d9); }
-.login-bg { background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 50%, #f0f9ff 100%); }
+.brand-gradient { background: linear-gradient(135deg, #047857, #0f766e); }
+.login-bg { background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 50%, #f0fdfa 100%); }
 
 @keyframes fadeIn {
   from { opacity: 0; }

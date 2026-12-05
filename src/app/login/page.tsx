@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from 'next/navigation'
 import { api, ApiError, formatPhone, linkademy, phoneToEmail } from '@/lib/client'
 import { LogoIcon } from '@/components/Logo'
 
-const inputClass = 'w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent'
+const inputClass = 'w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent'
 
 function LoginForm() {
   const router = useRouter()
@@ -45,13 +45,13 @@ function LoginForm() {
         <div className="text-center mb-10">
           <div className="flex items-center justify-center mb-4"><LogoIcon /></div>
           <h1 className="text-4xl font-black tracking-tight">
-            <span style={{ color: '#7c3aed' }}>Forest</span><span className="text-slate-800"> Math</span>
+            <span style={{ color: '#047857' }}>Forest</span><span className="text-slate-800"> Math</span>
           </h1>
           <p className="text-slate-400 text-sm mt-2 tracking-widest font-medium">평가원 기출 해설</p>
         </div>
 
         {/* 로그인 폼 */}
-        <div className="bg-white rounded-2xl shadow-sm border border-violet-100 p-6">
+        <div className="bg-white rounded-2xl shadow-sm border border-emerald-100 p-6">
           <form onSubmit={handleLogin} className="space-y-4">
             <div>
               <label className="block text-sm font-medium text-slate-700 mb-1.5">전화번호</label>

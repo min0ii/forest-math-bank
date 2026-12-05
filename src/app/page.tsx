@@ -40,7 +40,7 @@ function Chip({ on, children, onClick }: { on: boolean; children: React.ReactNod
     <button
       onClick={onClick}
       className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${
-        on ? 'bg-violet-600 text-white' : 'bg-violet-50 text-violet-700 hover:bg-violet-100'}`}
+        on ? 'bg-emerald-700 text-white' : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100'}`}
     >
       {children}
     </button>
@@ -127,7 +127,7 @@ function Search() {
               <span className="w-12 text-sm font-medium text-slate-500">학년도</span>
               <select
                 value={year ?? ''} onChange={e => select({ y: Number(e.target.value) || null, e: null, s: null, n: null })}
-                className="px-4 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent"
+                className="px-4 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
               >
                 <option value="">선택</option>
                 {years.map(y => <option key={y} value={y}>{y}학년도</option>)}
@@ -153,7 +153,7 @@ function Search() {
                     <button
                       key={n} onClick={() => select({ n })}
                       className={`h-10 w-10 rounded-xl text-sm font-semibold transition-colors ${
-                        number === n ? 'brand-gradient text-white shadow-sm' : 'bg-slate-50 text-slate-700 hover:bg-violet-50 hover:text-violet-700'}`}
+                        number === n ? 'brand-gradient text-white shadow-sm' : 'bg-slate-50 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700'}`}
                     >
                       {n}
                     </button>
@@ -172,20 +172,20 @@ function Search() {
         {problem && !loading && (
           <div className="mt-4"><article className="space-y-4 animate-fade-in-up">
             <div className="brand-gradient rounded-2xl p-5 text-white shadow-sm">
-              <p className="text-xs font-medium text-violet-200 tracking-wide">평가원 기출</p>
+              <p className="text-xs font-medium text-emerald-200 tracking-wide">평가원 기출</p>
               <h2 className="mt-1 text-lg font-bold">
                 {problem.year}학년도 {problem.exam} {problem.section !== '공통' && `${problem.section} `}{problem.number}번
               </h2>
               <div className="mt-3 flex items-center gap-2.5">
-                <p className="text-sm text-violet-100">정답</p>
+                <p className="text-sm text-emerald-100">정답</p>
                 <Answer p={problem} />
-                {problem.score && <p className="ml-auto text-sm text-violet-200">{problem.score}점</p>}
+                {problem.score && <p className="ml-auto text-sm text-emerald-200">{problem.score}점</p>}
               </div>
             </div>
 
             {problem.questionImages.length > 0 && (
               <section className="bg-white rounded-2xl border border-slate-200 p-3">
-                <h3 className="px-2 pt-1 pb-2.5 text-sm font-bold text-violet-700">문제</h3>
+                <h3 className="px-2 pt-1 pb-2.5 text-sm font-bold text-emerald-700">문제</h3>
                 {problem.questionImages.map((src, i) => (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img key={i} src={src} alt={`문제 ${i + 1}`} className="w-full rounded-xl" />
@@ -198,7 +198,7 @@ function Search() {
             )}
             {problem.solutions.map((s, si) => (
               <section key={s.id} className="bg-white rounded-2xl border border-slate-200 p-3">
-                <h3 className="px-2 pt-1 pb-2.5 text-sm font-bold text-violet-700">
+                <h3 className="px-2 pt-1 pb-2.5 text-sm font-bold text-emerald-700">
                   {s.title || (problem.solutions.length > 1 ? `해설 ${si + 1}` : '해설')}
                 </h3>
                 <div className="space-y-2">

@@ -24,7 +24,7 @@ function guessAnswer(raw: string | null): { format: AnswerFormat; answers: strin
   return { format: 'short_answer', answers: t ? [t] : [] }
 }
 
-const field = 'rounded-xl border border-slate-200 bg-white px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent'
+const field = 'rounded-xl border border-slate-200 bg-white px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent'
 
 function PendingCard({ p, onDone }: { p: Pending; onDone: (id: string) => void }) {
   const g = guessAnswer(p.raw_answer)
@@ -107,7 +107,7 @@ function PendingCard({ p, onDone }: { p: Pending; onDone: (id: string) => void }
         <div className="flex gap-1 rounded-xl bg-slate-100 p-1 text-sm">
           {(['multiple_choice', 'short_answer'] as const).map(f => (
             <button key={f} onClick={() => setFormat(f)}
-              className={`px-3 py-1.5 rounded-lg font-medium transition-colors ${format === f ? 'bg-white text-violet-700 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}>
+              className={`px-3 py-1.5 rounded-lg font-medium transition-colors ${format === f ? 'bg-white text-emerald-700 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}>
               {f === 'multiple_choice' ? '객관식' : '주관식'}
             </button>
           ))}
@@ -117,7 +117,7 @@ function PendingCard({ p, onDone }: { p: Pending; onDone: (id: string) => void }
             {['1', '2', '3', '4', '5'].map(n => (
               <button key={n}
                 onClick={() => setMc(mc.includes(n) ? mc.filter(x => x !== n) : [...mc, n].sort())}
-                className={`h-10 w-10 rounded-full text-lg transition-colors ${mc.includes(n) ? 'brand-gradient text-white shadow-sm' : 'bg-violet-50 text-violet-700 hover:bg-violet-100'}`}>
+                className={`h-10 w-10 rounded-full text-lg transition-colors ${mc.includes(n) ? 'brand-gradient text-white shadow-sm' : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100'}`}>
                 {CIRCLED[Number(n) - 1]}
               </button>
             ))}
@@ -175,7 +175,7 @@ export default function PendingPage() {
         {!items && !error && <Spinner label="불러오는 중..." />}
         {items && (
           <>
-            <p className="mt-4 text-sm font-medium text-slate-700">남은 항목 <span className="font-bold text-violet-700">{items.length}</span>개</p>
+            <p className="mt-4 text-sm font-medium text-slate-700">남은 항목 <span className="font-bold text-emerald-700">{items.length}</span>개</p>
             {items.length === 0 && (
               <p className="mt-3 bg-white rounded-2xl border border-slate-200 p-6 text-center text-slate-400">모두 처리했어요 🎉</p>
             )}
