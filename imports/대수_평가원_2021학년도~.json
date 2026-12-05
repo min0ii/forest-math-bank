@@ -1,0 +1,1843 @@
+{
+ "source_file": "대수 평가원 해설지(2021학년도~)_261203_153252.pdf",
+ "storage_prefix": "kice-daesu-2021/",
+ "problems": [
+  {
+   "year": 2021,
+   "exam": "6월",
+   "section": "이과",
+   "number": 9,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "6월",
+   "section": "이과",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "6월",
+   "section": "이과",
+   "number": 18,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "9월",
+   "section": "이과",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "9월",
+   "section": "이과",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     5
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "9월",
+   "section": "문과",
+   "number": 17,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     6
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "수능",
+   "section": "이과",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     7
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "수능",
+   "section": "이과",
+   "number": 27,
+   "answer_format": "short_answer",
+   "answers": [
+    "13"
+   ],
+   "solutions": [
+    [
+     8
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "예비",
+   "section": "공통",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     9
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "6월",
+   "section": "공통",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     10
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "6월",
+   "section": "공통",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "24"
+   ],
+   "solutions": [
+    [
+     11
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "9월",
+   "section": "공통",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "192"
+   ],
+   "solutions": [
+    [
+     12
+    ],
+    [
+     13
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "수능",
+   "section": "공통",
+   "number": 9,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     14
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "수능",
+   "section": "공통",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     15,
+     16
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "6월",
+   "section": "공통",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "426"
+   ],
+   "solutions": [
+    [
+     17
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "9월",
+   "section": "공통",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     18
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "9월",
+   "section": "공통",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "220"
+   ],
+   "solutions": [
+    [
+     19
+    ],
+    [
+     20
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "수능",
+   "section": "공통",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "33"
+   ],
+   "solutions": [
+    [
+     22
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "6월",
+   "section": "공통",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "110"
+   ],
+   "solutions": [
+    [
+     23
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "9월",
+   "section": "공통",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     24,
+     25
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "수능",
+   "section": "공통",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "10"
+   ],
+   "solutions": [
+    [
+     26
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "6월",
+   "section": "공통",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     27
+    ],
+    [
+     28
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "6월",
+   "section": "공통",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     29
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "9월",
+   "section": "공통",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     30
+    ],
+    [
+     31
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "수능",
+   "section": "공통",
+   "number": 20,
+   "answer_format": "short_answer",
+   "answers": [
+    "36"
+   ],
+   "solutions": [
+    [
+     32
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "exam": "6월",
+   "section": "공통",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     33
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "exam": "6월",
+   "section": "공통",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "38"
+   ],
+   "solutions": [
+    [
+     34,
+     35
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "exam": "9월",
+   "section": "공통",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     36
+    ],
+    [
+     138
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "exam": "9월",
+   "section": "공통",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "73"
+   ],
+   "solutions": [
+    [
+     37,
+     38
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "exam": "수능",
+   "section": "공통",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     39
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "exam": "수능",
+   "section": "공통",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "457"
+   ],
+   "solutions": [
+    [
+     40
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "6월",
+   "section": "이과",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     42
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "9월",
+   "section": "이과",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     43
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "9월",
+   "section": "이과",
+   "number": 21,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     44,
+     45
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "수능",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     47
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "예비",
+   "section": "공통",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "26"
+   ],
+   "solutions": [
+    [
+     48
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "6월",
+   "section": "공통",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     49
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "6월",
+   "section": "공통",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     50,
+     51
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "9월",
+   "section": "공통",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     52
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "9월",
+   "section": "공통",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     53
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "수능",
+   "section": "공통",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     54
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "6월",
+   "section": "공통",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     57
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "9월",
+   "section": "공통",
+   "number": 9,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     58
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "9월",
+   "section": "공통",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     59
+    ],
+    [
+     60
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "수능",
+   "section": "공통",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     62
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "6월",
+   "section": "공통",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     63
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "6월",
+   "section": "공통",
+   "number": 19,
+   "answer_format": "short_answer",
+   "answers": [
+    "8"
+   ],
+   "solutions": [
+    [
+     64
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "9월",
+   "section": "공통",
+   "number": 9,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     65
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "9월",
+   "section": "공통",
+   "number": 20,
+   "answer_format": "short_answer",
+   "answers": [
+    "98"
+   ],
+   "solutions": [
+    [
+     66
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "수능",
+   "section": "공통",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     67
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "수능",
+   "section": "공통",
+   "number": 19,
+   "answer_format": "short_answer",
+   "answers": [
+    "32"
+   ],
+   "solutions": [
+    [
+     68
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "6월",
+   "section": "공통",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     69
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "6월",
+   "section": "공통",
+   "number": 20,
+   "answer_format": "short_answer",
+   "answers": [
+    "24"
+   ],
+   "solutions": [
+    [
+     70,
+     71,
+     72,
+     73
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "9월",
+   "section": "공통",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     74
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "9월",
+   "section": "공통",
+   "number": 20,
+   "answer_format": "short_answer",
+   "answers": [
+    "15"
+   ],
+   "solutions": [
+    [
+     75
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "수능",
+   "section": "공통",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     76
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "수능",
+   "section": "공통",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     77
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "exam": "6월",
+   "section": "공통",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     78,
+     79
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "exam": "9월",
+   "section": "공통",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     80
+    ],
+    [
+     139
+    ]
+   ]
+  },
+  {
+   "year": 2027,
+   "exam": "6월",
+   "section": "공통",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     81,
+     82
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "6월",
+   "section": "문과",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     84
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "6월",
+   "section": "이과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     85
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "6월",
+   "section": "이과",
+   "number": 21,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     86
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "6월",
+   "section": "이과",
+   "number": 26,
+   "answer_format": "short_answer",
+   "answers": [
+    "7"
+   ],
+   "solutions": [
+    [
+     87
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "6월",
+   "section": "문과",
+   "number": 28,
+   "answer_format": "short_answer",
+   "answers": [
+    "58"
+   ],
+   "solutions": [
+    [
+     88
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "9월",
+   "section": "이과",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     89
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "9월",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     90
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "9월",
+   "section": "이과",
+   "number": 27,
+   "answer_format": "short_answer",
+   "answers": [
+    "9"
+   ],
+   "solutions": [
+    [
+     92
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "수능",
+   "section": "문과",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     93
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "수능",
+   "section": "이과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     94
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "수능",
+   "section": "이과",
+   "number": 21,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     95
+    ]
+   ]
+  },
+  {
+   "year": 2021,
+   "exam": "수능",
+   "section": "문과",
+   "number": 21,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     96
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "예비",
+   "section": "공통",
+   "number": 20,
+   "answer_format": "short_answer",
+   "answers": [
+    "25"
+   ],
+   "solutions": [
+    [
+     99
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "6월",
+   "section": "공통",
+   "number": 9,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     100
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "6월",
+   "section": "공통",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     101
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "9월",
+   "section": "공통",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     103
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "9월",
+   "section": "공통",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     104
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "수능",
+   "section": "공통",
+   "number": 3,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     105
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "수능",
+   "section": "공통",
+   "number": 18,
+   "answer_format": "short_answer",
+   "answers": [
+    "12"
+   ],
+   "solutions": [
+    [
+     106
+    ]
+   ]
+  },
+  {
+   "year": 2022,
+   "exam": "수능",
+   "section": "공통",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "678"
+   ],
+   "solutions": [
+    [
+     107
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "6월",
+   "section": "공통",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     108
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "6월",
+   "section": "공통",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     109
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "6월",
+   "section": "공통",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     110
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "9월",
+   "section": "공통",
+   "number": 7,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     111
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "9월",
+   "section": "공통",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     112
+    ]
+   ]
+  },
+  {
+   "year": 2023,
+   "exam": "수능",
+   "section": "공통",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     113,
+     114
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "6월",
+   "section": "공통",
+   "number": 9,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     115
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "6월",
+   "section": "공통",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     116
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "9월",
+   "section": "공통",
+   "number": 5,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     118
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "9월",
+   "section": "공통",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     119
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "9월",
+   "section": "공통",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "19"
+   ],
+   "solutions": [
+    [
+     120
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "수능",
+   "section": "공통",
+   "number": 6,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     121
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "수능",
+   "section": "공통",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     122
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "수능",
+   "section": "공통",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     123
+    ]
+   ]
+  },
+  {
+   "year": 2024,
+   "exam": "수능",
+   "section": "공통",
+   "number": 18,
+   "answer_format": "short_answer",
+   "answers": [
+    "9"
+   ],
+   "solutions": [
+    [
+     124
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "6월",
+   "section": "공통",
+   "number": 8,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     125
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "6월",
+   "section": "공통",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "231"
+   ],
+   "solutions": [
+    [
+     126
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "9월",
+   "section": "공통",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     127,
+     128
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "9월",
+   "section": "공통",
+   "number": 18,
+   "answer_format": "short_answer",
+   "answers": [
+    "29"
+   ],
+   "solutions": [
+    [
+     129
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "수능",
+   "section": "공통",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     131
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "exam": "수능",
+   "section": "공통",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "64"
+   ],
+   "solutions": [
+    [
+     133,
+     134
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "exam": "6월",
+   "section": "공통",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     135
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "exam": "6월",
+   "section": "공통",
+   "number": 20,
+   "answer_format": "short_answer",
+   "answers": [
+    "85"
+   ],
+   "solutions": [
+    [
+     136
+    ]
+   ]
+  },
+  {
+   "year": 2026,
+   "exam": "9월",
+   "section": "공통",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     137
+    ]
+   ]
+  },
+  {
+   "year": 2027,
+   "exam": "9월",
+   "section": "공통",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     140
+    ]
+   ]
+  },
+  {
+   "year": 2027,
+   "exam": "9월",
+   "section": "공통",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "97"
+   ],
+   "solutions": [
+    [
+     141
+    ]
+   ]
+  },
+  {
+   "year": 2028,
+   "exam": "예비",
+   "section": "공통",
+   "number": 30,
+   "answer_format": "short_answer",
+   "answers": [
+    "90"
+   ],
+   "solutions": [
+    [
+     142,
+     143
+    ]
+   ]
+  }
+ ],
+ "pending": [
+  {
+   "pages": [
+    21
+   ],
+   "raw_header": "23-수-13",
+   "raw_answer": "③",
+   "guess": {
+    "year": 2023,
+    "exam": "수능",
+    "section": "공통",
+    "number": 13
+   },
+   "reasons": [
+    "머리를 두 번 읽은 결과가 다름 (23-수-13 / 23-수-3)"
+   ]
+  },
+  {
+   "pages": [
+    46
+   ],
+   "raw_header": "21-수-10(가),28(나)",
+   "raw_answer": "21",
+   "guess": {
+    "year": 2021,
+    "exam": "수능",
+    "section": "이과",
+    "number": 10
+   },
+   "reasons": [
+    "머리를 두 번째로 읽지 못함",
+    "이과·문과 공통 문제: 이과 번호로 기록, 이과 번호의 답(보기 번호 등) 확인 필요"
+   ]
+  },
+  {
+   "pages": [
+    55
+   ],
+   "raw_header": "22-수-15",
+   "raw_answer": null,
+   "guess": {
+    "year": 2022,
+    "exam": "수능",
+    "section": "공통",
+    "number": 15
+   },
+   "reasons": [
+    "답을 찾지 못함"
+   ]
+  },
+  {
+   "pages": [
+    56
+   ],
+   "raw_header": "23-6-7",
+   "raw_answer": "④",
+   "guess": {
+    "year": 2023,
+    "exam": "6월",
+    "section": "공통",
+    "number": 7
+   },
+   "reasons": [
+    "56쪽 답을 두 번 읽은 결과가 다름 (④ / ①)"
+   ]
+  },
+  {
+   "pages": [
+    61
+   ],
+   "raw_header": "23-수-9",
+   "raw_answer": "③",
+   "guess": {
+    "year": 2023,
+    "exam": "수능",
+    "section": "공통",
+    "number": 9
+   },
+   "reasons": [
+    "61쪽 답을 두 번째로 읽지 못함"
+   ]
+  },
+  {
+   "pages": [
+    91
+   ],
+   "raw_header": "21-9-21(나)",
+   "raw_answer": "②",
+   "guess": {
+    "year": 2021,
+    "exam": "9월",
+    "section": "문과",
+    "number": 21
+   },
+   "reasons": [
+    "91쪽 답을 두 번째로 읽지 못함"
+   ]
+  },
+  {
+   "pages": [
+    97
+   ],
+   "raw_header": "22-예-13",
+   "raw_answer": "⑤",
+   "guess": {
+    "year": 2022,
+    "exam": "예비",
+    "section": "공통",
+    "number": 13
+   },
+   "reasons": [
+    "머리를 두 번 읽은 결과가 다름 (22-예-13 / 22-예-5)"
+   ]
+  },
+  {
+   "pages": [
+    98
+   ],
+   "raw_header": "22-예-15",
+   "raw_answer": "③",
+   "guess": {
+    "year": 2022,
+    "exam": "예비",
+    "section": "공통",
+    "number": 15
+   },
+   "reasons": [
+    "머리를 두 번 읽은 결과가 다름 (22-예-15 / 22-예-55)"
+   ]
+  },
+  {
+   "pages": [
+    102
+   ],
+   "raw_header": "22-9-7",
+   "raw_answer": "④",
+   "guess": {
+    "year": 2022,
+    "exam": "9월",
+    "section": "공통",
+    "number": 7
+   },
+   "reasons": [
+    "머리를 두 번 읽은 결과가 다름 (22-9-7 / 22-9-17)",
+    "102쪽 답을 두 번 읽은 결과가 다름 (④ / ①)"
+   ]
+  },
+  {
+   "pages": [
+    117
+   ],
+   "raw_header": "24-6-15",
+   "raw_answer": "②",
+   "guess": {
+    "year": 2024,
+    "exam": "6월",
+    "section": "공통",
+    "number": 15
+   },
+   "reasons": [
+    "117쪽 답을 두 번째로 읽지 못함"
+   ]
+  },
+  {
+   "pages": [
+    130
+   ],
+   "raw_header": "25-9-22",
+   "raw_answer": "8",
+   "guess": {
+    "year": 2025,
+    "exam": "9월",
+    "section": "공통",
+    "number": 22
+   },
+   "reasons": [
+    "130쪽 답을 두 번째로 읽지 못함"
+   ]
+  },
+  {
+   "pages": [
+    132
+   ],
+   "raw_header": "25-수-18",
+   "raw_answer": "96",
+   "guess": {
+    "year": 2025,
+    "exam": "수능",
+    "section": "공통",
+    "number": 18
+   },
+   "reasons": [
+    "132쪽 답을 두 번째로 읽지 못함"
+   ]
+  }
+ ]
+}

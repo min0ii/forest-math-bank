@@ -1,0 +1,3174 @@
+{
+ "source_file": "대수 평가원 해설지(~2020학년도)_261127_221544.pdf",
+ "storage_prefix": "kice-daesu-2020/",
+ "problems": [
+  {
+   "year": 2005,
+   "exam": "6월",
+   "section": "이과",
+   "number": 1,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     5
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "6월",
+   "section": "문과",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     6
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "6월",
+   "section": "문과",
+   "number": 18,
+   "answer_format": "short_answer",
+   "answers": [
+    "10"
+   ],
+   "solutions": [
+    [
+     7
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "6월",
+   "section": "문과",
+   "number": 20,
+   "answer_format": "short_answer",
+   "answers": [
+    "31"
+   ],
+   "solutions": [
+    [
+     8
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "6월",
+   "section": "문과",
+   "number": 29,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     9
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "9월",
+   "section": "문과",
+   "number": 5,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     10
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "9월",
+   "section": "문과",
+   "number": 7,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     11
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "9월",
+   "section": "문과",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     12
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "수능",
+   "section": "문과",
+   "number": 19,
+   "answer_format": "short_answer",
+   "answers": [
+    "80"
+   ],
+   "solutions": [
+    [
+     15
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "수능",
+   "section": "문과",
+   "number": 27,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     16
+    ]
+   ]
+  },
+  {
+   "year": 2006,
+   "exam": "6월",
+   "section": "문과",
+   "number": 4,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     17
+    ]
+   ]
+  },
+  {
+   "year": 2006,
+   "exam": "6월",
+   "section": "문과",
+   "number": 8,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     18
+    ]
+   ]
+  },
+  {
+   "year": 2006,
+   "exam": "9월",
+   "section": "문과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     20
+    ]
+   ]
+  },
+  {
+   "year": 2006,
+   "exam": "9월",
+   "section": "문과",
+   "number": 20,
+   "answer_format": "short_answer",
+   "answers": [
+    "12"
+   ],
+   "solutions": [
+    [
+     21
+    ]
+   ]
+  },
+  {
+   "year": 2006,
+   "exam": "수능",
+   "section": "문과",
+   "number": 9,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     22
+    ]
+   ]
+  },
+  {
+   "year": 2006,
+   "exam": "수능",
+   "section": "문과",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     23
+    ]
+   ]
+  },
+  {
+   "year": 2006,
+   "exam": "수능",
+   "section": "문과",
+   "number": 24,
+   "answer_format": "short_answer",
+   "answers": [
+    "13"
+   ],
+   "solutions": [
+    [
+     25
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "6월",
+   "section": "문과",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "16"
+   ],
+   "solutions": [
+    [
+     26
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "6월",
+   "section": "문과",
+   "number": 23,
+   "answer_format": "short_answer",
+   "answers": [
+    "37"
+   ],
+   "solutions": [
+    [
+     27
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "9월",
+   "section": "문과",
+   "number": 5,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     28
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "9월",
+   "section": "문과",
+   "number": 7,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     29
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "9월",
+   "section": "문과",
+   "number": 23,
+   "answer_format": "short_answer",
+   "answers": [
+    "259"
+   ],
+   "solutions": [
+    [
+     31
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "수능",
+   "section": "문과",
+   "number": 8,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     32
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "수능",
+   "section": "문과",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     33
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "수능",
+   "section": "문과",
+   "number": 25,
+   "answer_format": "short_answer",
+   "answers": [
+    "20"
+   ],
+   "solutions": [
+    [
+     34
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "수능",
+   "section": "문과",
+   "number": 27,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     35
+    ]
+   ]
+  },
+  {
+   "year": 2008,
+   "exam": "6월",
+   "section": "문과",
+   "number": 9,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     36
+    ]
+   ]
+  },
+  {
+   "year": 2008,
+   "exam": "6월",
+   "section": "문과",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     37
+    ]
+   ]
+  },
+  {
+   "year": 2008,
+   "exam": "6월",
+   "section": "문과",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     38
+    ],
+    [
+     39
+    ]
+   ]
+  },
+  {
+   "year": 2008,
+   "exam": "6월",
+   "section": "문과",
+   "number": 24,
+   "answer_format": "short_answer",
+   "answers": [
+    "58"
+   ],
+   "solutions": [
+    [
+     40
+    ]
+   ]
+  },
+  {
+   "year": 2008,
+   "exam": "6월",
+   "section": "문과",
+   "number": 27,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     41
+    ]
+   ]
+  },
+  {
+   "year": 2008,
+   "exam": "9월",
+   "section": "문과",
+   "number": 8,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     43
+    ]
+   ]
+  },
+  {
+   "year": 2008,
+   "exam": "수능",
+   "section": "문과",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     44
+    ]
+   ]
+  },
+  {
+   "year": 2008,
+   "exam": "수능",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     45
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "6월",
+   "section": "문과",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     46
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "6월",
+   "section": "문과",
+   "number": 17,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     47
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "6월",
+   "section": "문과",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "80"
+   ],
+   "solutions": [
+    [
+     48
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "6월",
+   "section": "문과",
+   "number": 24,
+   "answer_format": "short_answer",
+   "answers": [
+    "11"
+   ],
+   "solutions": [
+    [
+     49
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "6월",
+   "section": "문과",
+   "number": 26,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     50
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "6월",
+   "section": "문과",
+   "number": 27,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     51
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "9월",
+   "section": "문과",
+   "number": 10,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     52
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "9월",
+   "section": "문과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     53
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "9월",
+   "section": "문과",
+   "number": 20,
+   "answer_format": "short_answer",
+   "answers": [
+    "25"
+   ],
+   "solutions": [
+    [
+     54
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "9월",
+   "section": "문과",
+   "number": 25,
+   "answer_format": "short_answer",
+   "answers": [
+    "13"
+   ],
+   "solutions": [
+    [
+     55
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "수능",
+   "section": "문과",
+   "number": 4,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     56
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "수능",
+   "section": "문과",
+   "number": 7,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     57
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "수능",
+   "section": "문과",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     58
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "수능",
+   "section": "문과",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "20"
+   ],
+   "solutions": [
+    [
+     59
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "6월",
+   "section": "문과",
+   "number": 4,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     60
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "6월",
+   "section": "문과",
+   "number": 9,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     61
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "6월",
+   "section": "문과",
+   "number": 10,
+   "answer_format": "short_answer",
+   "answers": [
+    "6"
+   ],
+   "solutions": [
+    [
+     62
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "6월",
+   "section": "문과",
+   "number": 27,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     64
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "9월",
+   "section": "문과",
+   "number": 24,
+   "answer_format": "short_answer",
+   "answers": [
+    "63"
+   ],
+   "solutions": [
+    [
+     65
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "9월",
+   "section": "문과",
+   "number": 26,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     66
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "수능",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     67,
+     68
+    ]
+   ]
+  },
+  {
+   "year": 2011,
+   "exam": "6월",
+   "section": "문과",
+   "number": 8,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     69
+    ]
+   ]
+  },
+  {
+   "year": 2011,
+   "exam": "9월",
+   "section": "문과",
+   "number": 5,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     70
+    ]
+   ]
+  },
+  {
+   "year": 2011,
+   "exam": "9월",
+   "section": "문과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     71
+    ]
+   ]
+  },
+  {
+   "year": 2011,
+   "exam": "9월",
+   "section": "문과",
+   "number": 26,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     72
+    ]
+   ]
+  },
+  {
+   "year": 2011,
+   "exam": "수능",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     73
+    ]
+   ]
+  },
+  {
+   "year": 2012,
+   "exam": "6월",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     74
+    ]
+   ]
+  },
+  {
+   "year": 2012,
+   "exam": "6월",
+   "section": "문과",
+   "number": 30,
+   "answer_format": "short_answer",
+   "answers": [
+    "25"
+   ],
+   "solutions": [
+    [
+     75
+    ]
+   ]
+  },
+  {
+   "year": 2012,
+   "exam": "수능",
+   "section": "이과",
+   "number": 30,
+   "answer_format": "short_answer",
+   "answers": [
+    "39"
+   ],
+   "solutions": [
+    [
+     76
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "6월",
+   "section": "문과",
+   "number": 18,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     77
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "6월",
+   "section": "문과",
+   "number": 29,
+   "answer_format": "short_answer",
+   "answers": [
+    "36"
+   ],
+   "solutions": [
+    [
+     78
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "6월",
+   "section": "문과",
+   "number": 30,
+   "answer_format": "short_answer",
+   "answers": [
+    "86"
+   ],
+   "solutions": [
+    [
+     79
+    ],
+    [
+     169
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "9월",
+   "section": "문과",
+   "number": 6,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     80
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "9월",
+   "section": "문과",
+   "number": 30,
+   "answer_format": "short_answer",
+   "answers": [
+    "79"
+   ],
+   "solutions": [
+    [
+     81
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "수능",
+   "section": "문과",
+   "number": 26,
+   "answer_format": "short_answer",
+   "answers": [
+    "16"
+   ],
+   "solutions": [
+    [
+     82
+    ]
+   ]
+  },
+  {
+   "year": 2014,
+   "exam": "예비",
+   "section": "문과",
+   "number": 20,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     85
+    ]
+   ]
+  },
+  {
+   "year": 2014,
+   "exam": "6월",
+   "section": "문과",
+   "number": 20,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     87
+    ]
+   ]
+  },
+  {
+   "year": 2014,
+   "exam": "6월",
+   "section": "문과",
+   "number": 27,
+   "answer_format": "short_answer",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     88
+    ]
+   ]
+  },
+  {
+   "year": 2014,
+   "exam": "수능",
+   "section": "문과",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     89
+    ]
+   ]
+  },
+  {
+   "year": 2016,
+   "exam": "6월",
+   "section": "문과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     90
+    ]
+   ]
+  },
+  {
+   "year": 2017,
+   "exam": "6월",
+   "section": "문과",
+   "number": 30,
+   "answer_format": "short_answer",
+   "answers": [
+    "78"
+   ],
+   "solutions": [
+    [
+     95
+    ]
+   ]
+  },
+  {
+   "year": 2018,
+   "exam": "9월",
+   "section": "이과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     96
+    ],
+    [
+     97
+    ]
+   ]
+  },
+  {
+   "year": 2018,
+   "exam": "수능",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     98
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "6월",
+   "section": "이과",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     99
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "9월",
+   "section": "이과",
+   "number": 7,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     100
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "수능",
+   "section": "이과",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     101
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "수능",
+   "section": "문과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     102
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "exam": "6월",
+   "section": "이과",
+   "number": 24,
+   "answer_format": "short_answer",
+   "answers": [
+    "15"
+   ],
+   "solutions": [
+    [
+     103
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "exam": "9월",
+   "section": "문과",
+   "number": 28,
+   "answer_format": "short_answer",
+   "answers": [
+    "75"
+   ],
+   "solutions": [
+    [
+     104
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "exam": "수능",
+   "section": "이과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     105
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "exam": "수능",
+   "section": "문과",
+   "number": 17,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     106
+    ]
+   ]
+  },
+  {
+   "year": 2018,
+   "exam": "9월",
+   "section": "이과",
+   "number": 6,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     117
+    ]
+   ]
+  },
+  {
+   "year": 2018,
+   "exam": "수능",
+   "section": "이과",
+   "number": 7,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     118
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "9월",
+   "section": "이과",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     119
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "수능",
+   "section": "이과",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     120
+    ]
+   ]
+  },
+  {
+   "year": 2004,
+   "exam": "수능",
+   "section": "문과",
+   "number": 19,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     122
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "6월",
+   "section": "문과",
+   "number": 7,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     123
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "6월",
+   "section": "문과",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "15"
+   ],
+   "solutions": [
+    [
+     124
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "9월",
+   "section": "문과",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     125
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "수능",
+   "section": "문과",
+   "number": 12,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     126
+    ]
+   ]
+  },
+  {
+   "year": 2005,
+   "exam": "수능",
+   "section": "문과",
+   "number": 21,
+   "answer_format": "short_answer",
+   "answers": [
+    "35"
+   ],
+   "solutions": [
+    [
+     128
+    ]
+   ]
+  },
+  {
+   "year": 2006,
+   "exam": "6월",
+   "section": "문과",
+   "number": 24,
+   "answer_format": "short_answer",
+   "answers": [
+    "440"
+   ],
+   "solutions": [
+    [
+     129
+    ]
+   ]
+  },
+  {
+   "year": 2006,
+   "exam": "수능",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     131
+    ]
+   ]
+  },
+  {
+   "year": 2006,
+   "exam": "수능",
+   "section": "문과",
+   "number": 29,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     132
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "6월",
+   "section": "문과",
+   "number": 26,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     134
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "9월",
+   "section": "문과",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     135
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "9월",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     136
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "9월",
+   "section": "문과",
+   "number": 28,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     138
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "수능",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     139
+    ]
+   ]
+  },
+  {
+   "year": 2007,
+   "exam": "수능",
+   "section": "문과",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "13"
+   ],
+   "solutions": [
+    [
+     140
+    ]
+   ]
+  },
+  {
+   "year": 2008,
+   "exam": "수능",
+   "section": "문과",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     142
+    ]
+   ]
+  },
+  {
+   "year": 2008,
+   "exam": "수능",
+   "section": "문과",
+   "number": 28,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     143
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "6월",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     144
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "6월",
+   "section": "문과",
+   "number": 28,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     145
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "exam": "9월",
+   "section": "문과",
+   "number": 28,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     146
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "6월",
+   "section": "문과",
+   "number": 8,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     147
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "6월",
+   "section": "문과",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     148
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "9월",
+   "section": "문과",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     149
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "9월",
+   "section": "문과",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "31"
+   ],
+   "solutions": [
+    [
+     150
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "수능",
+   "section": "문과",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "21"
+   ],
+   "solutions": [
+    [
+     151
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "수능",
+   "section": "문과",
+   "number": 24,
+   "answer_format": "short_answer",
+   "answers": [
+    "108"
+   ],
+   "solutions": [
+    [
+     152
+    ]
+   ]
+  },
+  {
+   "year": 2010,
+   "exam": "수능",
+   "section": "문과",
+   "number": 30,
+   "answer_format": "short_answer",
+   "answers": [
+    "16"
+   ],
+   "solutions": [
+    [
+     153
+    ]
+   ]
+  },
+  {
+   "year": 2011,
+   "exam": "6월",
+   "section": "문과",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     154
+    ]
+   ]
+  },
+  {
+   "year": 2011,
+   "exam": "6월",
+   "section": "문과",
+   "number": 6,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     155
+    ]
+   ]
+  },
+  {
+   "year": 2011,
+   "exam": "9월",
+   "section": "문과",
+   "number": 17,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     156
+    ]
+   ]
+  },
+  {
+   "year": 2011,
+   "exam": "9월",
+   "section": "이과",
+   "number": 23,
+   "answer_format": "short_answer",
+   "answers": [
+    "39"
+   ],
+   "solutions": [
+    [
+     157
+    ]
+   ]
+  },
+  {
+   "year": 2011,
+   "exam": "수능",
+   "section": "문과",
+   "number": 22,
+   "answer_format": "short_answer",
+   "answers": [
+    "15"
+   ],
+   "solutions": [
+    [
+     158
+    ]
+   ]
+  },
+  {
+   "year": 2011,
+   "exam": "수능",
+   "section": "문과",
+   "number": 30,
+   "answer_format": "short_answer",
+   "answers": [
+    "21"
+   ],
+   "solutions": [
+    [
+     159
+    ]
+   ]
+  },
+  {
+   "year": 2012,
+   "exam": "6월",
+   "section": "문과",
+   "number": 6,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     160
+    ]
+   ]
+  },
+  {
+   "year": 2012,
+   "exam": "6월",
+   "section": "이과",
+   "number": 17,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     161
+    ]
+   ]
+  },
+  {
+   "year": 2012,
+   "exam": "9월",
+   "section": "이과",
+   "number": 19,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     162
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "6월",
+   "section": "문과",
+   "number": 8,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     164
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "6월",
+   "section": "이과",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     165
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "6월",
+   "section": "이과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     166
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "6월",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     167
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "6월",
+   "section": "이과",
+   "number": 28,
+   "answer_format": "short_answer",
+   "answers": [
+    "513"
+   ],
+   "solutions": [
+    [
+     168
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "9월",
+   "section": "문과",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     170
+    ]
+   ]
+  },
+  {
+   "year": 2013,
+   "exam": "수능",
+   "section": "이과",
+   "number": 27,
+   "answer_format": "short_answer",
+   "answers": [
+    "23"
+   ],
+   "solutions": [
+    [
+     171
+    ]
+   ]
+  },
+  {
+   "year": 2014,
+   "exam": "예비",
+   "section": "문과",
+   "number": 18,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     172
+    ]
+   ]
+  },
+  {
+   "year": 2014,
+   "exam": "6월",
+   "section": "문과",
+   "number": 7,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     173
+    ]
+   ]
+  },
+  {
+   "year": 2014,
+   "exam": "9월",
+   "section": "문과",
+   "number": 30,
+   "answer_format": "short_answer",
+   "answers": [
+    "103"
+   ],
+   "solutions": [
+    [
+     175
+    ]
+   ]
+  },
+  {
+   "year": 2014,
+   "exam": "수능",
+   "section": "문과",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     176
+    ]
+   ]
+  },
+  {
+   "year": 2015,
+   "exam": "6월",
+   "section": "문과",
+   "number": 17,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     178
+    ]
+   ]
+  },
+  {
+   "year": 2015,
+   "exam": "6월",
+   "section": "문과",
+   "number": 26,
+   "answer_format": "short_answer",
+   "answers": [
+    "34"
+   ],
+   "solutions": [
+    [
+     179
+    ]
+   ]
+  },
+  {
+   "year": 2015,
+   "exam": "6월",
+   "section": "문과",
+   "number": 28,
+   "answer_format": "short_answer",
+   "answers": [
+    "8"
+   ],
+   "solutions": [
+    [
+     180
+    ]
+   ]
+  },
+  {
+   "year": 2015,
+   "exam": "6월",
+   "section": "이과",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     181
+    ]
+   ]
+  },
+  {
+   "year": 2015,
+   "exam": "9월",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     182
+    ]
+   ]
+  },
+  {
+   "year": 2015,
+   "exam": "9월",
+   "section": "문과",
+   "number": 24,
+   "answer_format": "short_answer",
+   "answers": [
+    "88"
+   ],
+   "solutions": [
+    [
+     183
+    ]
+   ]
+  },
+  {
+   "year": 2015,
+   "exam": "수능",
+   "section": "문과",
+   "number": 17,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     184
+    ]
+   ]
+  },
+  {
+   "year": 2016,
+   "exam": "6월",
+   "section": "문과",
+   "number": 16,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     186
+    ]
+   ]
+  },
+  {
+   "year": 2017,
+   "exam": "6월",
+   "section": "문과",
+   "number": 20,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "5"
+   ],
+   "solutions": [
+    [
+     187
+    ]
+   ]
+  },
+  {
+   "year": 2017,
+   "exam": "9월",
+   "section": "문과",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     188
+    ]
+   ]
+  },
+  {
+   "year": 2017,
+   "exam": "9월",
+   "section": "문과",
+   "number": 17,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     189
+    ]
+   ]
+  },
+  {
+   "year": 2017,
+   "exam": "수능",
+   "section": "문과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     190
+    ]
+   ]
+  },
+  {
+   "year": 2018,
+   "exam": "6월",
+   "section": "문과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     191
+    ]
+   ]
+  },
+  {
+   "year": 2018,
+   "exam": "9월",
+   "section": "문과",
+   "number": 11,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     193
+    ]
+   ]
+  },
+  {
+   "year": 2018,
+   "exam": "9월",
+   "section": "문과",
+   "number": 19,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     194
+    ]
+   ]
+  },
+  {
+   "year": 2018,
+   "exam": "수능",
+   "section": "문과",
+   "number": 14,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     195
+    ]
+   ]
+  },
+  {
+   "year": 2018,
+   "exam": "수능",
+   "section": "문과",
+   "number": 27,
+   "answer_format": "short_answer",
+   "answers": [
+    "14"
+   ],
+   "solutions": [
+    [
+     196
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "6월",
+   "section": "문과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "3"
+   ],
+   "solutions": [
+    [
+     197
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "9월",
+   "section": "문과",
+   "number": 26,
+   "answer_format": "short_answer",
+   "answers": [
+    "10"
+   ],
+   "solutions": [
+    [
+     198
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "9월",
+   "section": "문과",
+   "number": 29,
+   "answer_format": "short_answer",
+   "answers": [
+    "8"
+   ],
+   "solutions": [
+    [
+     199
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "수능",
+   "section": "문과",
+   "number": 13,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "1"
+   ],
+   "solutions": [
+    [
+     200
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "수능",
+   "section": "문과",
+   "number": 24,
+   "answer_format": "short_answer",
+   "answers": [
+    "63"
+   ],
+   "solutions": [
+    [
+     201
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "exam": "수능",
+   "section": "문과",
+   "number": 29,
+   "answer_format": "short_answer",
+   "answers": [
+    "117"
+   ],
+   "solutions": [
+    [
+     202
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "exam": "6월",
+   "section": "문과",
+   "number": 28,
+   "answer_format": "short_answer",
+   "answers": [
+    "162"
+   ],
+   "solutions": [
+    [
+     204
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "exam": "9월",
+   "section": "문과",
+   "number": 7,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "2"
+   ],
+   "solutions": [
+    [
+     205
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "exam": "9월",
+   "section": "문과",
+   "number": 24,
+   "answer_format": "short_answer",
+   "answers": [
+    "8"
+   ],
+   "solutions": [
+    [
+     206
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "exam": "9월",
+   "section": "문과",
+   "number": 26,
+   "answer_format": "short_answer",
+   "answers": [
+    "9"
+   ],
+   "solutions": [
+    [
+     207
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "exam": "수능",
+   "section": "문과",
+   "number": 15,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     208
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "exam": "수능",
+   "section": "문과",
+   "number": 21,
+   "answer_format": "multiple_choice",
+   "answers": [
+    "4"
+   ],
+   "solutions": [
+    [
+     209
+    ]
+   ]
+  },
+  {
+   "year": 2020,
+   "exam": "수능",
+   "section": "문과",
+   "number": 23,
+   "answer_format": "short_answer",
+   "answers": [
+    "36"
+   ],
+   "solutions": [
+    [
+     210
+    ]
+   ]
+  }
+ ],
+ "pending": [
+  {
+   "pages": [
+    1
+   ],
+   "raw_header": "94-수",
+   "raw_answer": "②",
+   "guess": {
+    "year": null,
+    "exam": null,
+    "section": null,
+    "number": null
+   },
+   "reasons": [
+    "머리 형식이 특이함",
+    "머리를 두 번째로 읽지 못함",
+    "1쪽 답을 두 번 읽은 결과가 다름 (② / ③)"
+   ]
+  },
+  {
+   "pages": [
+    2
+   ],
+   "raw_header": "04-6-6(나)",
+   "raw_answer": "①",
+   "guess": {
+    "year": 2004,
+    "exam": "6월",
+    "section": "문과",
+    "number": 6
+   },
+   "reasons": [
+    "시대에 맞지 않는 구역 표시 (나)"
+   ]
+  },
+  {
+   "pages": [
+    3
+   ],
+   "raw_header": "04-수-30(인)",
+   "raw_answer": "10.75",
+   "guess": {
+    "year": 2004,
+    "exam": "수능",
+    "section": "문과",
+    "number": 30
+   },
+   "reasons": [
+    "3쪽 답을 두 번째로 읽지 못함"
+   ]
+  },
+  {
+   "pages": [
+    4
+   ],
+   "raw_header": "05-예",
+   "raw_answer": "②",
+   "guess": {
+    "year": null,
+    "exam": null,
+    "section": null,
+    "number": null
+   },
+   "reasons": [
+    "머리 형식이 특이함",
+    "머리를 두 번째로 읽지 못함"
+   ]
+  },
+  {
+   "pages": [
+    13
+   ],
+   "raw_header": "05-수-5(나)",
+   "raw_answer": "①",
+   "guess": {
+    "year": 2005,
+    "exam": "수능",
+    "section": "문과",
+    "number": 5
+   },
+   "reasons": [
+    "13쪽 답을 두 번 읽은 결과가 다름 (① / 0)"
+   ]
+  },
+  {
+   "pages": [
+    14
+   ],
+   "raw_header": "05-수-10(나)",
+   "raw_answer": null,
+   "guess": {
+    "year": 2005,
+    "exam": "수능",
+    "section": "문과",
+    "number": 10
+   },
+   "reasons": [
+    "답을 찾지 못함"
+   ]
+  },
+  {
+   "pages": [
+    19
+   ],
+   "raw_header": "06-6-12(나)",
+   "raw_answer": null,
+   "guess": {
+    "year": 2006,
+    "exam": "6월",
+    "section": "문과",
+    "number": 12
+   },
+   "reasons": [
+    "답을 찾지 못함"
+   ]
+  },
+  {
+   "pages": [
+    24
+   ],
+   "raw_header": "06-수-21(나)",
+   "raw_answer": "25",
+   "guess": {
+    "year": 2006,
+    "exam": "수능",
+    "section": "문과",
+    "number": 21
+   },
+   "reasons": [
+    "머리를 두 번 읽은 결과가 다름 (06-수-21(나) / 06-수-2(나))"
+   ]
+  },
+  {
+   "pages": [
+    30
+   ],
+   "raw_header": "07-9-20(나)",
+   "raw_answer": null,
+   "guess": {
+    "year": 2007,
+    "exam": "9월",
+    "section": "문과",
+    "number": 20
+   },
+   "reasons": [
+    "답을 찾지 못함"
+   ]
+  },
+  {
+   "pages": [
+    42
+   ],
+   "raw_header": "08-9-4(나)",
+   "raw_answer": "②",
+   "guess": {
+    "year": 2008,
+    "exam": "9월",
+    "section": "문과",
+    "number": 4
+   },
+   "reasons": [
+    "42쪽 답을 두 번 읽은 결과가 다름 (② / ③)"
+   ]
+  },
+  {
+   "pages": [
+    63
+   ],
+   "raw_header": "10-6-16",
+   "raw_answer": "①",
+   "guess": {
+    "year": 2010,
+    "exam": "6월",
+    "section": null,
+    "number": 16
+   },
+   "reasons": [
+    "구역 표시 없음"
+   ]
+  },
+  {
+   "pages": [
+    83
+   ],
+   "raw_header": "14-예-8(가)",
+   "raw_answer": "②",
+   "guess": {
+    "year": 2014,
+    "exam": "예비",
+    "section": "이과",
+    "number": 8
+   },
+   "reasons": [
+    "시대에 맞지 않는 구역 표시 (가)",
+    "83쪽 답을 두 번 읽은 결과가 다름 (② / ③)"
+   ]
+  },
+  {
+   "pages": [
+    84
+   ],
+   "raw_header": "14-예-9(A)",
+   "raw_answer": null,
+   "guess": {
+    "year": 2014,
+    "exam": "예비",
+    "section": "문과",
+    "number": 9
+   },
+   "reasons": [
+    "답을 찾지 못함"
+   ]
+  },
+  {
+   "pages": [
+    86
+   ],
+   "raw_header": "14-6-17(가)",
+   "raw_answer": "④",
+   "guess": {
+    "year": 2014,
+    "exam": "6월",
+    "section": "이과",
+    "number": 17
+   },
+   "reasons": [
+    "시대에 맞지 않는 구역 표시 (가)"
+   ]
+  },
+  {
+   "pages": [
+    91
+   ],
+   "raw_header": "16-6-18(B)",
+   "raw_answer": "②",
+   "guess": {
+    "year": 2016,
+    "exam": "6월",
+    "section": "이과",
+    "number": 18
+   },
+   "reasons": [
+    "91쪽 답을 두 번 읽은 결과가 다름 (② / ③)"
+   ]
+  },
+  {
+   "pages": [
+    92
+   ],
+   "raw_header": "16-6-20(A)",
+   "raw_answer": "21",
+   "guess": {
+    "year": 2016,
+    "exam": "6월",
+    "section": "문과",
+    "number": 20
+   },
+   "reasons": [
+    "번호와 답 모양이 맞지 않음"
+   ]
+  },
+  {
+   "pages": [
+    93
+   ],
+   "raw_header": "16-6-28(A)",
+   "raw_answer": "15",
+   "guess": {
+    "year": 2016,
+    "exam": "6월",
+    "section": "문과",
+    "number": 28
+   },
+   "reasons": [
+    "93쪽 답을 두 번 읽은 결과가 다름 (15 / 55)"
+   ]
+  },
+  {
+   "pages": [
+    94
+   ],
+   "raw_header": "16-수-20(B)",
+   "raw_answer": "19",
+   "guess": {
+    "year": 2016,
+    "exam": "수능",
+    "section": "이과",
+    "number": 20
+   },
+   "reasons": [
+    "머리를 두 번 읽은 결과가 다름 (16-수-20(B) / 10-수-20(B))",
+    "번호와 답 모양이 맞지 않음"
+   ]
+  },
+  {
+   "pages": [
+    107
+   ],
+   "raw_header": "00-수",
+   "raw_answer": "④",
+   "guess": {
+    "year": null,
+    "exam": null,
+    "section": null,
+    "number": null
+   },
+   "reasons": [
+    "머리 형식이 특이함",
+    "머리를 두 번째로 읽지 못함",
+    "같은 머리가 다른 쪽에도 있음"
+   ]
+  },
+  {
+   "pages": [
+    108
+   ],
+   "raw_header": "00-수",
+   "raw_answer": "⑤",
+   "guess": {
+    "year": null,
+    "exam": null,
+    "section": null,
+    "number": null
+   },
+   "reasons": [
+    "머리 형식이 특이함",
+    "머리를 두 번째로 읽지 못함",
+    "같은 머리가 다른 쪽에도 있음"
+   ]
+  },
+  {
+   "pages": [
+    109
+   ],
+   "raw_header": "00-수",
+   "raw_answer": "10",
+   "guess": {
+    "year": null,
+    "exam": null,
+    "section": null,
+    "number": null
+   },
+   "reasons": [
+    "머리 형식이 특이함",
+    "머리를 두 번째로 읽지 못함",
+    "같은 머리가 다른 쪽에도 있음"
+   ]
+  },
+  {
+   "pages": [
+    110
+   ],
+   "raw_header": "01-수",
+   "raw_answer": "⑤",
+   "guess": {
+    "year": null,
+    "exam": null,
+    "section": null,
+    "number": null
+   },
+   "reasons": [
+    "머리 형식이 특이함",
+    "머리를 두 번째로 읽지 못함",
+    "같은 머리가 다른 쪽에도 있음"
+   ]
+  },
+  {
+   "pages": [
+    111
+   ],
+   "raw_header": "01-수",
+   "raw_answer": "①",
+   "guess": {
+    "year": null,
+    "exam": null,
+    "section": null,
+    "number": null
+   },
+   "reasons": [
+    "머리 형식이 특이함",
+    "머리를 두 번째로 읽지 못함",
+    "111쪽 답을 두 번 읽은 결과가 다름 (① / 0)",
+    "같은 머리가 다른 쪽에도 있음"
+   ]
+  },
+  {
+   "pages": [
+    112
+   ],
+   "raw_header": "03-평",
+   "raw_answer": "24.75",
+   "guess": {
+    "year": null,
+    "exam": null,
+    "section": null,
+    "number": null
+   },
+   "reasons": [
+    "머리 형식이 특이함",
+    "머리를 두 번째로 읽지 못함",
+    "112쪽 답을 두 번째로 읽지 못함",
+    "같은 머리가 다른 쪽에도 있음"
+   ]
+  },
+  {
+   "pages": [
+    113
+   ],
+   "raw_header": "03-수",
+   "raw_answer": "①",
+   "guess": {
+    "year": null,
+    "exam": null,
+    "section": null,
+    "number": null
+   },
+   "reasons": [
+    "머리 형식이 특이함",
+    "머리를 두 번째로 읽지 못함"
+   ]
+  },
+  {
+   "pages": [
+    114
+   ],
+   "raw_header": "04-6-9(나)",
+   "raw_answer": null,
+   "guess": {
+    "year": 2004,
+    "exam": "6월",
+    "section": "문과",
+    "number": 9
+   },
+   "reasons": [
+    "시대에 맞지 않는 구역 표시 (나)",
+    "답을 찾지 못함"
+   ]
+  },
+  {
+   "pages": [
+    115
+   ],
+   "raw_header": "04-9-29(나)",
+   "raw_answer": null,
+   "guess": {
+    "year": 2004,
+    "exam": "9월",
+    "section": "문과",
+    "number": 29
+   },
+   "reasons": [
+    "시대에 맞지 않는 구역 표시 (나)",
+    "답을 찾지 못함"
+   ]
+  },
+  {
+   "pages": [
+    116
+   ],
+   "raw_header": "04-9",
+   "raw_answer": "②",
+   "guess": {
+    "year": null,
+    "exam": null,
+    "section": null,
+    "number": null
+   },
+   "reasons": [
+    "머리 형식이 특이함",
+    "머리를 두 번째로 읽지 못함"
+   ]
+  },
+  {
+   "pages": [
+    121
+   ],
+   "raw_header": "03-평",
+   "raw_answer": "39",
+   "guess": {
+    "year": null,
+    "exam": null,
+    "section": null,
+    "number": null
+   },
+   "reasons": [
+    "머리 형식이 특이함",
+    "머리를 두 번째로 읽지 못함",
+    "121쪽 답을 두 번 읽은 결과가 다름 (39 / 89)",
+    "같은 머리가 다른 쪽에도 있음"
+   ]
+  },
+  {
+   "pages": [
+    127
+   ],
+   "raw_header": "05-수-40(가)",
+   "raw_answer": "175",
+   "guess": {
+    "year": 2005,
+    "exam": "수능",
+    "section": "이과",
+    "number": 40
+   },
+   "reasons": [
+    "번호가 30보다 큼"
+   ]
+  },
+  {
+   "pages": [
+    130
+   ],
+   "raw_header": "06-9-14(나)",
+   "raw_answer": "①",
+   "guess": {
+    "year": 2006,
+    "exam": "9월",
+    "section": "문과",
+    "number": 14
+   },
+   "reasons": [
+    "130쪽 답을 두 번 읽은 결과가 다름 (① / 0)"
+   ]
+  },
+  {
+   "pages": [
+    133
+   ],
+   "raw_header": "07-6-17(나)",
+   "raw_answer": null,
+   "guess": {
+    "year": 2007,
+    "exam": "6월",
+    "section": "문과",
+    "number": 17
+   },
+   "reasons": [
+    "답을 찾지 못함"
+   ]
+  },
+  {
+   "pages": [
+    137
+   ],
+   "raw_header": "07-9-36(가)",
+   "raw_answer": "②",
+   "guess": {
+    "year": 2007,
+    "exam": "9월",
+    "section": "이과",
+    "number": 36
+   },
+   "reasons": [
+    "번호가 30보다 큼"
+   ]
+  },
+  {
+   "pages": [
+    141
+   ],
+   "raw_header": "08-9-23(나)",
+   "raw_answer": "25",
+   "guess": {
+    "year": 2008,
+    "exam": "9월",
+    "section": "문과",
+    "number": 23
+   },
+   "reasons": [
+    "머리를 두 번째로 읽지 못함"
+   ]
+  },
+  {
+   "pages": [
+    163
+   ],
+   "raw_header": "12-수-25(나)",
+   "raw_answer": "10",
+   "guess": {
+    "year": 2012,
+    "exam": "수능",
+    "section": "문과",
+    "number": 25
+   },
+   "reasons": [
+    "163쪽 답을 두 번 읽은 결과가 다름 (10 / 0)"
+   ]
+  },
+  {
+   "pages": [
+    174
+   ],
+   "raw_header": "14-6-28(A)",
+   "raw_answer": "11",
+   "guess": {
+    "year": 2014,
+    "exam": "6월",
+    "section": "문과",
+    "number": 28
+   },
+   "reasons": [
+    "174쪽 답을 두 번째로 읽지 못함"
+   ]
+  },
+  {
+   "pages": [
+    177
+   ],
+   "raw_header": "15-6-8(가)",
+   "raw_answer": "④",
+   "guess": {
+    "year": 2015,
+    "exam": "6월",
+    "section": "이과",
+    "number": 8
+   },
+   "reasons": [
+    "시대에 맞지 않는 구역 표시 (가)"
+   ]
+  },
+  {
+   "pages": [
+    185
+   ],
+   "raw_header": "15-수-21(B)",
+   "raw_answer": "109",
+   "guess": {
+    "year": 2015,
+    "exam": "수능",
+    "section": "이과",
+    "number": 21
+   },
+   "reasons": [
+    "번호와 답 모양이 맞지 않음"
+   ]
+  },
+  {
+   "pages": [
+    192
+   ],
+   "raw_header": "18-6-29(나)",
+   "raw_answer": "13",
+   "guess": {
+    "year": 2018,
+    "exam": "6월",
+    "section": "문과",
+    "number": 29
+   },
+   "reasons": [
+    "192쪽 답을 두 번째로 읽지 못함"
+   ]
+  },
+  {
+   "pages": [
+    203
+   ],
+   "raw_header": "20-6-13(나)",
+   "raw_answer": "③",
+   "guess": {
+    "year": 2020,
+    "exam": "6월",
+    "section": "문과",
+    "number": 13
+   },
+   "reasons": [
+    "머리를 두 번 읽은 결과가 다름 (20-6-13(나) / 20-6-3(나))"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+import { NextResponse } from 'next/server'
+import { getViewer } from '@/lib/server/viewer'
+import { bank, signedUrls, safe } from '@/lib/server/bank'
+import { BUCKET_PROBLEM, BUCKET_SOLUTION } from '@/lib/constants'
+
+// GET /api/problem?year=2024&exam=6월&section=공통&number=15
+// → 정답 · 문제 그림 · 해설 그림 (순서대로)
+export const GET = safe(async (req: Request) => {
+  const r = await getViewer(req)
+  if ('error' in r) return r.error
+
+  const q = new URL(req.url).searchParams
+  const year = Number(q.get('year'))
+  const exam = q.get('exam') ?? ''
+  const section = q.get('section') ?? ''
+  const number = Number(q.get('number'))
+  if (!year || !exam || !section || !number) {
+    return NextResponse.json({ error: '학년도·시험·구역·번호를 모두 골라 주세요.' }, { status: 400 })
+  }
+
+  const db = bank()
+  const { data: source } = await db.from('sources').select('id')
+    .eq('kind', 'kice').eq('school_year', year).eq('exam', exam).maybeSingle()
+  if (!source) return NextResponse.json({ error: '등록되지 않은 시험이에요.' }, { status: 404 })
+
+  const { data: problem } = await db.from('problems')
+    .select('id, answer_format, score, answers, question_images')
+    .eq('source_id', source.id).eq('section', section).eq('number', number).maybeSingle()
+  if (!problem) return NextResponse.json({ error: '아직 등록되지 않은 문항이에요.' }, { status: 404 })
+
+  const { data: sols } = await db.from('problem_solutions')
+    .select('id, title, image_paths').eq('problem_id', problem.id).order('order_num')
+
+  try {
+    const questionImages = await signedUrls(BUCKET_PROBLEM, problem.question_images ?? [])
+    const solutions = await Promise.all((sols ?? []).map(async s => ({
+      id: s.id, title: s.title, images: await signedUrls(BUCKET_SOLUTION, s.image_paths),
+    })))
+    return NextResponse.json({
+      problem: {
+        year, exam, section, number,
+        answerFormat: problem.answer_format, score: problem.score, answers: problem.answers,
+        questionImages, solutions,
+      },
+    })
+  } catch (e) {
+    return NextResponse.json({ error: (e as Error).message }, { status: 500 })
+  }
+})
