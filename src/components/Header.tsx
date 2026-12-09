@@ -27,6 +27,7 @@ export default function Header({ viewer, onSignOut }: { viewer: Viewer | null; o
         {viewer?.role === 'teacher' && (
           <nav className="hidden sm:flex items-center gap-1.5 ml-2">
             {tab('/', '검색')}
+            {tab('/teacher/upload', '해설 올리기')}
             {tab('/teacher/pending', '확인 대기함')}
           </nav>
         )}
@@ -45,6 +46,7 @@ export default function Header({ viewer, onSignOut }: { viewer: Viewer | null; o
       {viewer?.role === 'teacher' && (
         <nav className="sm:hidden flex items-center gap-1.5 px-4 pb-3">
           {tab('/', '검색')}
+          {tab('/teacher/upload', '해설 올리기')}
           {tab('/teacher/pending', '확인 대기함')}
         </nav>
       )}

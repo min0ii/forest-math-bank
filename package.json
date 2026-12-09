@@ -9,9 +9,11 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@supabase/ssr": "0.10.2",
     "@supabase/supabase-js": "^2.120.0",
     "lucide-react": "^1.88.0",
     "next": "16.2.4",
+    "pdfjs-dist": "^6.5.438",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },

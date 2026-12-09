@@ -15,3 +15,11 @@ export type AnswerFormat = 'multiple_choice' | 'short_answer'
 // Storage 버킷. DB의 image_paths 에는 버킷 안의 경로만 저장한다 (예: '2024/06/공통-15-1.png')
 export const BUCKET_PROBLEM = 'problem-images'
 export const BUCKET_SOLUTION = 'solution-images'
+
+// 학년도에 맞는 구역: 2022학년도~ 공통·선택과목, ~2021학년도 이과/문과
+export function sectionsForYear(year: number): readonly Section[] {
+  return year >= 2022 ? ['공통', '미적분', '확률과 통계', '기하'] : ['이과', '문과']
+}
+
+// 선생님이 웹에서 올린 해설 사진 위치 (solution-images 안): teacher-uploads/<선생님 Linkademy id>/<무작위>.jpg
+export const TEACHER_UPLOAD_DIR = 'teacher-uploads'

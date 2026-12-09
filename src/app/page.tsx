@@ -1,6 +1,7 @@
 'use client'
 
 import { Suspense, useEffect, useMemo, useState } from 'react'
+import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import Header from '@/components/Header'
 import Spinner from '@/components/Spinner'
@@ -13,7 +14,7 @@ type Problem = {
   year: number; exam: string; section: string; number: number
   answerFormat: 'multiple_choice' | 'short_answer'; score: number | null; answers: string[]
   questionImages: string[]
-  solutions: { id: string; title: string | null; images: string[] }[]
+  solutions: { id: string; title: string | null; images: string[]; mine: boolean }[]
 }
 
 // 객관식 정답은 원문자 글자(①) 대신 얇은 동그라미 안에 숫자로 그린다 (글꼴마다 원문자가 굵거나 높이가 달라서)
@@ -108,6 +109,17 @@ function Search() {
   const problem = current?.problem ?? null
   const loading = !!key && !current
 
+  // 내가 올린 손풀이 해설 지우기
+  async function removeSolution(id: string) {
+    if (!current?.problem || !window.confirm('이 해설을 지울까요? 지우면 되돌릴 수 없어요.')) return
+    try {
+      await api(`/api/solutions/${id}`, { method: 'DELETE' })
+      setResult({ ...current, problem: { ...current.problem, solutions: current.problem.solutions.filter(s => s.id !== id) } })
+    } catch (e) {
+      window.alert((e as ApiError).message)
+    }
+  }
+
   return (
     <>
       <Header viewer={viewer} onSignOut={signOut} />
@@ -198,9 +210,16 @@ function Search() {
             )}
             {problem.solutions.map((s, si) => (
               <section key={s.id} className="bg-white rounded-2xl border border-slate-200 p-3">
-                <h3 className="px-2 pt-1 pb-2.5 text-sm font-bold text-emerald-700">
-                  {s.title || (problem.solutions.length > 1 ? `해설 ${si + 1}` : '해설')}
-                </h3>
+                <div className="flex items-center px-2 pt-1 pb-2.5">
+                  <h3 className="text-sm font-bold text-emerald-700">
+                    {s.title || (problem.solutions.length > 1 ? `해설 ${si + 1}` : '해설')}
+                  </h3>
+                  {s.mine && (
+                    <button onClick={() => removeSolution(s.id)} className="ml-auto text-xs text-slate-400 hover:text-red-500 transition-colors">
+                      지우기
+                    </button>
+                  )}
+                </div>
                 <div className="space-y-2">
                   {s.images.map((src, i) => (
                     // eslint-disable-next-line @next/next/no-img-element
@@ -209,6 +228,13 @@ function Search() {
                 </div>
               </section>
             ))}
+
+            {viewer?.role === 'teacher' && (
+              <Link href={`/teacher/upload?${new URLSearchParams({ y: String(problem.year), e: problem.exam, s: problem.section, n: String(problem.number) })}`}
+                className="block rounded-2xl border-2 border-dashed border-emerald-200 bg-emerald-50/50 py-4 text-center text-sm font-semibold text-emerald-700 hover:bg-emerald-50 transition-colors">
+                ＋ 이 문항에 내 손풀이 해설 올리기
+              </Link>
+            )}
           </article></div>
         )}
       </main>

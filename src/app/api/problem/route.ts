@@ -29,12 +29,13 @@ export const GET = safe(async (req: Request) => {
   if (!problem) return NextResponse.json({ error: '아직 등록되지 않은 문항이에요.' }, { status: 404 })
 
   const { data: sols } = await db.from('problem_solutions')
-    .select('id, title, image_paths').eq('problem_id', problem.id).order('order_num')
+    .select('id, title, image_paths, created_by, source_file').eq('problem_id', problem.id).order('order_num')
 
   try {
     const questionImages = await signedUrls(BUCKET_PROBLEM, problem.question_images ?? [])
     const solutions = await Promise.all((sols ?? []).map(async s => ({
       id: s.id, title: s.title, images: await signedUrls(BUCKET_SOLUTION, s.image_paths),
+      mine: !s.source_file && s.created_by === r.viewer.id, // 내가 웹에서 올린 해설 → 지울 수 있음
     })))
     return NextResponse.json({
       problem: {

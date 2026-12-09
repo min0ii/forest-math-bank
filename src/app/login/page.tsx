@@ -1,8 +1,8 @@
 'use client'
 
-import { Suspense, useState } from 'react'
+import { Suspense, useEffect, useState } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
-import { api, ApiError, formatPhone, linkademy, phoneToEmail } from '@/lib/client'
+import { api, ApiError, formatPhone, linkademy, phoneToEmail, signOutHere } from '@/lib/client'
 import { LogoIcon } from '@/components/Logo'
 
 const inputClass = 'w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent'
@@ -14,6 +14,12 @@ function LoginForm() {
   const [password, setPassword] = useState('')
   const [error, setError] = useState(reason ?? '')
   const [loading, setLoading] = useState(false)
+
+  // Linkademy에 이미 로그인되어 있으면(같은 쿠키) 바로 들어간다
+  useEffect(() => {
+    if (reason) return
+    api('/api/me').then(() => router.replace('/')).catch(() => {})
+  }, [reason, router])
 
   async function handleLogin(e: React.FormEvent) {
     e.preventDefault()
@@ -31,7 +37,7 @@ function LoginForm() {
       await api('/api/me')
       router.replace('/')
     } catch (err) {
-      await linkademy.auth.signOut()
+      await signOutHere()
       setError((err as ApiError).message)
       setLoading(false)
     }
