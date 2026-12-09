@@ -14,7 +14,7 @@ type Problem = {
   kind: Kind; year: number; exam: string; section: string; number: number
   answerFormat: 'multiple_choice' | 'short_answer'; score: number | null; answers: string[]
   questionImages: string[]
-  solutions: { id: string; title: string | null; images: string[]; mine: boolean }[]
+  solutions: { id: string; title: string | null; images: string[]; canDelete: boolean }[]
 }
 
 // 객관식 정답은 원문자 글자(①) 대신 얇은 동그라미 안에 숫자로 그린다 (글꼴마다 원문자가 굵거나 높이가 달라서)
@@ -114,7 +114,7 @@ function Search() {
   const problem = current?.problem ?? null
   const loading = !!key && !current
 
-  // 내가 올린 손풀이 해설 지우기
+  // 해설 지우기 (내가 올린 손풀이, 관리자는 모든 해설)
   async function removeSolution(id: string) {
     if (!current?.problem || !window.confirm('이 해설을 지울까요? 지우면 되돌릴 수 없어요.')) return
     try {
@@ -225,7 +225,7 @@ function Search() {
                   <h3 className="text-sm font-bold text-emerald-700">
                     {s.title || (problem.solutions.length > 1 ? `해설 ${si + 1}` : '해설')}
                   </h3>
-                  {s.mine && (
+                  {s.canDelete && (
                     <button onClick={() => removeSolution(s.id)} className="ml-auto text-xs text-slate-400 hover:text-red-500 transition-colors">
                       지우기
                     </button>
