@@ -53,7 +53,7 @@ function LoginForm() {
           <h1 className="text-4xl font-black tracking-tight">
             <span style={{ color: '#047857' }}>Forest</span><span className="text-slate-800"> Math</span>
           </h1>
-          <p className="text-slate-400 text-sm mt-2 tracking-widest font-medium">평가원 기출 해설</p>
+          <p className="text-slate-400 text-sm mt-2 tracking-widest font-medium">기출 해설</p>
         </div>
 
         {/* 로그인 폼 */}

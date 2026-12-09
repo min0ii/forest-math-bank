@@ -6,7 +6,9 @@ import Header from '@/components/Header'
 import { api, ApiError, uploadPhoto } from '@/lib/client'
 import { useViewer } from '@/lib/useViewer'
 import { filesToPages, type PageImage } from '@/lib/pages'
-import { EXAMS, sectionsForYear, type AnswerFormat } from '@/lib/constants'
+import {
+  EDU_GRADES, EDU_MONTHS, EXAMS, KINDS, KIND_LABEL, SINGLE_EXAM, isKind, sectionsFor, type AnswerFormat, type Kind,
+} from '@/lib/constants'
 
 const CIRCLED = '①②③④⑤'
 const YEARS = Array.from({ length: 2028 - 1994 + 1 }, (_, i) => 2028 - i)
@@ -31,25 +33,35 @@ function Upload() {
   const params = useSearchParams()
 
   // ── 1. 어느 문항 ──
+  const k0 = params.get('k')
+  const [kind, setKind] = useState<Kind>(isKind(k0) ? k0 : 'kice')
   const [year, setYear] = useState(params.get('y') ?? '')
-  const [exam, setExam] = useState(params.get('e') ?? '')
-  const [section, setSection] = useState(params.get('s') ?? '')
+  // 시험: 평가원은 6월·9월·수능·예비, 교육청은 학년 + 월, 사관학교·경찰대는 하나뿐('1차')
+  const e0 = params.get('e') ?? ''
+  const [kiceExam, setKiceExam] = useState(kind === 'kice' ? e0 : '')
+  const [grade, setGrade] = useState(kind === 'edu' ? e0.split(' ')[0] ?? '' : '')
+  const [month, setMonth] = useState(kind === 'edu' ? e0.split(' ')[1] ?? '' : '')
+  const exam = kind === 'kice' ? kiceExam : kind === 'edu' ? (grade && month ? `${grade} ${month}` : '') : SINGLE_EXAM
+  const [pickedSection, setSection] = useState(params.get('s') ?? '')
   const [number, setNumber] = useState(params.get('n') ?? '')
-  const sections = year ? sectionsForYear(Number(year)) : []
-  function pickYear(y: string) {
-    setYear(y)
-    if (!y || !(sectionsForYear(Number(y)) as readonly string[]).includes(section)) setSection('')
+  const sections = year && exam ? sectionsFor(kind, Number(year), exam) : []
+  // 구역이 하나뿐이면 그것, 고른 구역이 이 시험에 없으면 비움
+  const section = sections.length === 1 ? sections[0]
+    : (sections as readonly string[]).includes(pickedSection) ? pickedSection : ''
+  function pickKind(k: Kind) {
+    setKind(k)
+    setKiceExam(''); setGrade(''); setMonth(''); setSection('')
   }
 
   const n = Number(number)
   const key = viewer && year && exam && section && Number.isInteger(n) && n >= 1 && n <= 50
-    ? JSON.stringify([year, exam, section, n]) : null
+    ? JSON.stringify([kind, year, exam, section, n]) : null
   const [lookup, setLookup] = useState<Lookup | null>(null)
   useEffect(() => {
     if (!key) return
     let alive = true
-    const [y, e, s, num] = JSON.parse(key) as [string, string, string, number]
-    const q = new URLSearchParams({ year: y, exam: e, section: s, number: String(num) })
+    const [k, y, e, s, num] = JSON.parse(key) as [Kind, string, string, string, number]
+    const q = new URLSearchParams({ kind: k, year: y, exam: e, section: s, number: String(num) })
     api<{ problem: Found }>(`/api/problem?${q}`)
       .then(r => { if (alive) setLookup({ key, state: r.problem }) })
       .catch((err: ApiError) => { if (alive) setLookup({ key, state: err.status === 404 ? 'new' : { error: err.message } }) })
@@ -117,11 +129,11 @@ function Upload() {
       await api('/api/solutions', {
         method: 'POST',
         body: JSON.stringify({
-          year: Number(year), exam, section, number: n, paths,
+          kind, year: Number(year), exam, section, number: n, paths,
           ...(isNew ? { answerFormat: format, answers } : {}),
         }),
       })
-      router.push(`/?${new URLSearchParams({ y: year, e: exam, s: section, n: String(n) })}`)
+      router.push(`/?${new URLSearchParams({ k: kind, y: year, e: exam, s: section, n: String(n) })}`)
     } catch (e) {
       setError((e as ApiError).message)
       setProgress(null)
@@ -140,26 +152,49 @@ function Upload() {
         {/* 1. 어느 문항 */}
         <section className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
           <h2 className="font-bold text-slate-800">1. 어느 문항인가요?</h2>
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="w-12 text-sm font-medium text-slate-500">종류</span>
+            {KINDS.map(k => <Chip key={k} on={kind === k} onClick={() => pickKind(k)}>{KIND_LABEL[k]}</Chip>)}
+          </div>
           <div className="flex flex-wrap items-center gap-3">
             <span className="w-12 text-sm font-medium text-slate-500">학년도</span>
-            <select value={year} onChange={e => pickYear(e.target.value)} className={field}>
+            <select value={year} onChange={e => setYear(e.target.value)} className={field}>
               <option value="">선택</option>
               {YEARS.map(y => <option key={y} value={y}>{y}학년도</option>)}
             </select>
+            {year && kind !== 'kice' && (
+              <span className="text-xs text-slate-400">
+                {kind === 'edu' ? '시험지에 적힌 학년도 (= 시험 본 해)' : '시험지에 적힌 학년도 (시험은 그 전 해에 봐요)'}
+              </span>
+            )}
           </div>
-          {year && (
+          {year && kind === 'kice' && (
             <div className="flex flex-wrap items-center gap-2">
               <span className="w-12 text-sm font-medium text-slate-500">시험</span>
-              {EXAMS.map(x => <Chip key={x} on={exam === x} onClick={() => setExam(x)}>{x}</Chip>)}
+              {EXAMS.map(x => <Chip key={x} on={kiceExam === x} onClick={() => setKiceExam(x)}>{x}</Chip>)}
             </div>
           )}
-          {year && exam && (
+          {year && kind === 'edu' && (
+            <>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="w-12 text-sm font-medium text-slate-500">학년</span>
+                {EDU_GRADES.map(x => <Chip key={x} on={grade === x} onClick={() => setGrade(x)}>{x}</Chip>)}
+              </div>
+              {grade && (
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="w-12 text-sm font-medium text-slate-500">월</span>
+                  {EDU_MONTHS.map(x => <Chip key={x} on={month === x} onClick={() => setMonth(x)}>{x}</Chip>)}
+                </div>
+              )}
+            </>
+          )}
+          {year && exam && sections.length > 1 && (
             <div className="flex flex-wrap items-center gap-2">
               <span className="w-12 text-sm font-medium text-slate-500">구역</span>
               {sections.map(x => <Chip key={x} on={section === x} onClick={() => setSection(x)}>{x}</Chip>)}
             </div>
           )}
-          {year && exam && section && (
+          {section && (
             <div className="flex flex-wrap items-center gap-3">
               <span className="w-12 text-sm font-medium text-slate-500">번호</span>
               <input value={number} onChange={e => setNumber(e.target.value.replace(/\D/g, '').slice(0, 2))}

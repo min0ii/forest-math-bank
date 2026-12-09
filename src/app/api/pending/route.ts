@@ -9,7 +9,7 @@ export const GET = safe(async (req: Request) => {
   if ('error' in r) return r.error
 
   const { data, error } = await bank().from('pending_pages')
-    .select('id, source_file, source_pages, image_paths, raw_header, raw_answer, guess_school_year, guess_exam, guess_section, guess_number, reasons, created_at')
+    .select('id, source_file, source_pages, image_paths, raw_header, raw_answer, guess_kind, guess_school_year, guess_exam, guess_section, guess_number, reasons, created_at')
     .eq('status', 'pending')
     .order('created_at')
     .order('source_file')

@@ -5,16 +5,23 @@ import Header from '@/components/Header'
 import Spinner from '@/components/Spinner'
 import { api, ApiError } from '@/lib/client'
 import { useViewer } from '@/lib/useViewer'
-import { EXAMS, SECTIONS, type AnswerFormat } from '@/lib/constants'
+import { EDU_GRADES, EDU_MONTHS, EXAMS, KINDS, KIND_LABEL, SECTIONS, SINGLE_EXAM, type AnswerFormat, type Kind } from '@/lib/constants'
 
 type Pending = {
   id: string; source_file: string; source_pages: number[]; images: string[]
   raw_header: string | null; raw_answer: string | null
-  guess_school_year: number | null; guess_exam: string | null; guess_section: string | null; guess_number: number | null
+  guess_kind: Kind | null; guess_school_year: number | null; guess_exam: string | null; guess_section: string | null; guess_number: number | null
   reasons: string[]
 }
 
 const CIRCLED = '①②③④⑤'
+// 종류마다 고를 수 있는 시험
+const EXAM_OPTIONS: Record<Kind, string[]> = {
+  kice: [...EXAMS],
+  edu: EDU_GRADES.flatMap(g => EDU_MONTHS.map(m => `${g} ${m}`)),
+  military: [SINGLE_EXAM],
+  police: [SINGLE_EXAM],
+}
 
 // AI가 읽은 답('④', '457')으로 객관식/주관식과 정답 칸을 미리 채운다
 function guessAnswer(raw: string | null): { format: AnswerFormat; answers: string[] } {
@@ -28,6 +35,7 @@ const field = 'rounded-xl border border-slate-200 bg-white px-3 py-2 text-slate-
 
 function PendingCard({ p, onDone }: { p: Pending; onDone: (id: string) => void }) {
   const g = guessAnswer(p.raw_answer)
+  const [kind, setKind] = useState<Kind>(p.guess_kind ?? 'kice')
   const [year, setYear] = useState(p.guess_school_year?.toString() ?? '')
   const [exam, setExam] = useState(p.guess_exam ?? '')
   const [section, setSection] = useState(p.guess_section ?? '')
@@ -53,7 +61,7 @@ function PendingCard({ p, onDone }: { p: Pending; onDone: (id: string) => void }
 
   function resolve() {
     const answers = format === 'multiple_choice' ? mc : short.split(',').map(s => s.trim()).filter(Boolean)
-    send({ action: 'resolve', year: Number(year), exam, section, number: Number(number), answerFormat: format, answers })
+    send({ action: 'resolve', kind, year: Number(year), exam: kind === 'military' || kind === 'police' ? SINGLE_EXAM : exam, section, number: Number(number), answerFormat: format, answers })
   }
 
   function discard() {
@@ -82,14 +90,20 @@ function PendingCard({ p, onDone }: { p: Pending; onDone: (id: string) => void }
         ))}
       </div>
 
-      <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-5">
+        <label className="text-sm font-medium text-slate-700">종류
+          <select value={kind} onChange={e => { setKind(e.target.value as Kind); setExam('') }} className={`${field} mt-1.5 w-full`}>
+            {KINDS.map(k => <option key={k} value={k}>{KIND_LABEL[k]}</option>)}
+          </select>
+        </label>
         <label className="text-sm font-medium text-slate-700">학년도
           <input value={year} onChange={e => setYear(e.target.value)} inputMode="numeric" placeholder="2024" className={`${field} mt-1.5 w-full`} />
         </label>
         <label className="text-sm font-medium text-slate-700">시험
-          <select value={exam} onChange={e => setExam(e.target.value)} className={`${field} mt-1.5 w-full`}>
+          <select value={kind === 'military' || kind === 'police' ? SINGLE_EXAM : exam} onChange={e => setExam(e.target.value)}
+            disabled={kind === 'military' || kind === 'police'} className={`${field} mt-1.5 w-full disabled:bg-slate-50`}>
             <option value="">선택</option>
-            {EXAMS.map(x => <option key={x}>{x}</option>)}
+            {EXAM_OPTIONS[kind].map(x => <option key={x}>{x}</option>)}
           </select>
         </label>
         <label className="text-sm font-medium text-slate-700">구역

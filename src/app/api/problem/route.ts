@@ -1,15 +1,18 @@
 import { NextResponse } from 'next/server'
 import { getViewer } from '@/lib/server/viewer'
 import { bank, signedUrls, safe } from '@/lib/server/bank'
-import { BUCKET_PROBLEM, BUCKET_SOLUTION } from '@/lib/constants'
+import { BUCKET_PROBLEM, BUCKET_SOLUTION, isKind } from '@/lib/constants'
+import { sourceId } from '@/lib/server/sources'
 
-// GET /api/problem?year=2024&exam=6월&section=공통&number=15
+// GET /api/problem?kind=kice&year=2024&exam=6월&section=공통&number=15 (kind 없으면 평가원)
 // → 정답 · 문제 그림 · 해설 그림 (순서대로)
 export const GET = safe(async (req: Request) => {
   const r = await getViewer(req)
   if ('error' in r) return r.error
 
   const q = new URL(req.url).searchParams
+  const kind = q.get('kind') ?? 'kice'
+  if (!isKind(kind)) return NextResponse.json({ error: '시험 종류를 확인해 주세요.' }, { status: 400 })
   const year = Number(q.get('year'))
   const exam = q.get('exam') ?? ''
   const section = q.get('section') ?? ''
@@ -19,13 +22,12 @@ export const GET = safe(async (req: Request) => {
   }
 
   const db = bank()
-  const { data: source } = await db.from('sources').select('id')
-    .eq('kind', 'kice').eq('school_year', year).eq('exam', exam).maybeSingle()
-  if (!source) return NextResponse.json({ error: '등록되지 않은 시험이에요.' }, { status: 404 })
+  const sid = await sourceId(db, kind, year, exam)
+  if (!sid) return NextResponse.json({ error: '등록되지 않은 시험이에요.' }, { status: 404 })
 
   const { data: problem } = await db.from('problems')
     .select('id, answer_format, score, answers, question_images')
-    .eq('source_id', source.id).eq('section', section).eq('number', number).maybeSingle()
+    .eq('source_id', sid).eq('section', section).eq('number', number).maybeSingle()
   if (!problem) return NextResponse.json({ error: '아직 등록되지 않은 문항이에요.' }, { status: 404 })
 
   const { data: sols } = await db.from('problem_solutions')
@@ -39,7 +41,7 @@ export const GET = safe(async (req: Request) => {
     })))
     return NextResponse.json({
       problem: {
-        year, exam, section, number,
+        kind, year, exam, section, number,
         answerFormat: problem.answer_format, score: problem.score, answers: problem.answers,
         questionImages, solutions,
       },

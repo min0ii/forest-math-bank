@@ -1,12 +1,13 @@
 import { NextResponse } from 'next/server'
 import { getViewer } from '@/lib/server/viewer'
 import { bank, safe } from '@/lib/server/bank'
-import { EXAMS, TEACHER_UPLOAD_DIR, sectionsForYear, type AnswerFormat } from '@/lib/constants'
+import { KIND_LABEL, TEACHER_UPLOAD_DIR, isKind, isValidExam, sectionsFor, type AnswerFormat } from '@/lib/constants'
+import { sourceId } from '@/lib/server/sources'
 
 const bad = (message: string, status = 400) => NextResponse.json({ error: message }, { status })
 
 type Body = {
-  year: number; exam: string; section: string; number: number
+  kind?: string; year: number; exam: string; section: string; number: number
   paths: string[]                                  // /api/upload 가 돌려준 사진 위치 (보여 줄 순서대로)
   answerFormat?: AnswerFormat; answers?: string[]  // 아직 없는 문항일 때만 필요
 }
@@ -19,11 +20,14 @@ export const POST = safe(async (req: Request) => {
   const db = bank()
 
   // ── 입력 확인 ──
+  const kind = body.kind ?? 'kice'
   const year = Number(body.year), number = Number(body.number)
+  if (!isKind(kind)) return bad('시험 종류를 골라 주세요.')
   if (!Number.isInteger(year) || year < 1994 || year > 2100) return bad('학년도를 확인해 주세요.')
-  if (!(EXAMS as readonly string[]).includes(body.exam)) return bad('시험을 골라 주세요.')
-  if (!(sectionsForYear(year) as readonly string[]).includes(body.section)) {
-    return bad(`${year}학년도는 구역을 ${sectionsForYear(year).join('·')} 중에서 골라 주세요.`)
+  if (!isValidExam(kind, body.exam)) return bad('시험을 골라 주세요.')
+  const sections = sectionsFor(kind, year, body.exam)
+  if (!(sections as readonly string[]).includes(body.section)) {
+    return bad(`${year}학년도 ${KIND_LABEL[kind]} 시험은 구역을 ${sections.join('·')} 중에서 골라 주세요.`)
   }
   if (!Number.isInteger(number) || number < 1 || number > 50) return bad('문항 번호를 확인해 주세요.')
   const mine = `${TEACHER_UPLOAD_DIR}/${r.viewer.id}/`
@@ -33,17 +37,11 @@ export const POST = safe(async (req: Request) => {
   if (paths.some(p => typeof p !== 'string' || !p.startsWith(mine) || p.includes('..'))) return bad('사진 위치가 올바르지 않아요.')
 
   // ── 시험: 없으면 등록 ──
-  let { data: source } = await db.from('sources').select('id')
-    .eq('kind', 'kice').eq('school_year', year).eq('exam', body.exam).maybeSingle()
-  if (!source) {
-    const ins = await db.from('sources').insert({ kind: 'kice', school_year: year, exam: body.exam }).select('id').single()
-    if (ins.error) return bad('시험을 등록하지 못했어요.', 500)
-    source = ins.data
-  }
+  const sid = (await sourceId(db, kind, year, body.exam, true))!
 
   // ── 문항: 있으면 그대로, 없으면 정답과 함께 새로 ──
   const { data: existing } = await db.from('problems').select('id')
-    .eq('source_id', source.id).eq('section', body.section).eq('number', number).maybeSingle()
+    .eq('source_id', sid).eq('section', body.section).eq('number', number).maybeSingle()
   let problemId = existing?.id as string | undefined
   if (!problemId) {
     const answers = (body.answers ?? []).map(a => String(a).trim()).filter(Boolean)
@@ -53,7 +51,7 @@ export const POST = safe(async (req: Request) => {
       return bad('객관식 정답은 1~5 중에서 골라 주세요.')
     }
     const ins = await db.from('problems').insert({
-      source_id: source.id, section: body.section, number,
+      source_id: sid, section: body.section, number,
       answer_format: body.answerFormat, answers, created_by: r.viewer.id,
     }).select('id').single()
     if (ins.error) return bad('문항을 등록하지 못했어요.', 500)

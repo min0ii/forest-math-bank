@@ -49,13 +49,13 @@ if (!dry) {
 
 // ── 2. 자동 문항 ──
 const sourceIds = new Map()
-async function sourceId(year, exam) {
-  const k = `${year}|${exam}`
+async function sourceId(year, exam, kind = 'kice') {
+  const k = `${kind}|${year}|${exam}`
   if (sourceIds.has(k)) return sourceIds.get(k)
-  let { data, error } = await db.from('sources').select('id').eq('kind', 'kice').eq('school_year', year).eq('exam', exam).maybeSingle()
+  let { data, error } = await db.from('sources').select('id').eq('kind', kind).eq('school_year', year).eq('exam', exam).maybeSingle()
   if (error) fail('시험 찾기 실패', error)
   if (!data) {
-    ({ data, error } = await db.from('sources').insert({ kind: 'kice', school_year: year, exam }).select('id').single())
+    ({ data, error } = await db.from('sources').insert({ kind, school_year: year, exam }).select('id').single())
     if (error) fail(`시험 등록 실패 (${year} ${exam})`, error)
   }
   sourceIds.set(k, data.id)
@@ -67,7 +67,7 @@ const stats = { pendingDone: 0, newProblems: 0, sameProblems: 0, conflicts: [], 
 for (const pr of plan.problems) {
   const label = `${pr.year} ${pr.exam} ${pr.section} ${pr.number}번`
   if (dry) { stats.newProblems++; stats.newSolutions += pr.solutions.length; continue }
-  const sid = await sourceId(pr.year, pr.exam)
+  const sid = await sourceId(pr.year, pr.exam, pr.kind)
   let { data: prob, error } = await db.from('problems').select('id, answers, answer_format')
     .eq('source_id', sid).eq('section', pr.section).eq('number', pr.number).maybeSingle()
   if (error) fail(`${label} 찾기 실패`, error)
@@ -111,7 +111,7 @@ for (const e of existing) {
 }
 const pendingFields = pd => ({
   raw_header: pd.raw_header, raw_answer: pd.raw_answer,
-  guess_school_year: pd.guess.year, guess_exam: pd.guess.exam, guess_section: pd.guess.section, guess_number: pd.guess.number,
+  guess_kind: pd.guess.kind ?? 'kice', guess_school_year: pd.guess.year, guess_exam: pd.guess.exam, guess_section: pd.guess.section, guess_number: pd.guess.number,
   reasons: pd.reasons,
 })
 stats.pendingUpdated = 0

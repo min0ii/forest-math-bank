@@ -3,7 +3,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: '포레스트 매스 기출 해설',
-  description: '평가원 기출 문항 해설 검색',
+  description: '평가원·교육청·사관학교·경찰대 기출 문항 해설 검색',
   formatDetection: { telephone: false },
 }
 

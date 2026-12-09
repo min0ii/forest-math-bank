@@ -1,13 +1,14 @@
 import { NextResponse, type NextRequest } from 'next/server'
 import { getViewer } from '@/lib/server/viewer'
 import { bank, safe } from '@/lib/server/bank'
-import { EXAMS, SECTIONS, type AnswerFormat } from '@/lib/constants'
+import { KIND_LABEL, isKind, isValidExam, sectionsFor, type AnswerFormat } from '@/lib/constants'
+import { sourceId } from '@/lib/server/sources'
 
 const bad = (message: string, status = 400) => NextResponse.json({ error: message }, { status })
 
 type ResolveBody = {
   action: 'resolve'
-  year: number; exam: string; section: string; number: number
+  kind?: string; year: number; exam: string; section: string; number: number
   answerFormat: AnswerFormat; answers: string[]; score?: number | null
 }
 type DiscardBody = { action: 'discard'; memo?: string }
@@ -40,11 +41,16 @@ export const POST = safe(async (req: NextRequest, ctx: RouteContext<'/api/pendin
   if (body.action !== 'resolve') return bad('알 수 없는 요청이에요.')
 
   // ── 입력 확인 ──
+  const kind = body.kind ?? 'kice'
+  if (!isKind(kind)) return bad('시험 종류를 골라 주세요.')
   const year = Number(body.year), number = Number(body.number)
   const answers = (body.answers ?? []).map(a => String(a).trim()).filter(Boolean)
   if (!Number.isInteger(year) || year < 1994 || year > 2100) return bad('학년도를 확인해 주세요.')
-  if (!(EXAMS as readonly string[]).includes(body.exam)) return bad('시험 종류를 골라 주세요.')
-  if (!(SECTIONS as readonly string[]).includes(body.section)) return bad('구역을 골라 주세요.')
+  if (!isValidExam(kind, body.exam)) return bad('시험을 골라 주세요.')
+  const sections = sectionsFor(kind, year, body.exam)
+  if (!(sections as readonly string[]).includes(body.section)) {
+    return bad(`${year}학년도 ${KIND_LABEL[kind]} 시험은 구역을 ${sections.join('·')} 중에서 골라 주세요.`)
+  }
   if (!Number.isInteger(number) || number < 1 || number > 50) return bad('문항 번호를 확인해 주세요.')
   if (body.answerFormat !== 'multiple_choice' && body.answerFormat !== 'short_answer') return bad('객관식/주관식을 골라 주세요.')
   if (answers.length === 0) return bad('정답을 입력해 주세요.')
@@ -53,17 +59,11 @@ export const POST = safe(async (req: NextRequest, ctx: RouteContext<'/api/pendin
   }
 
   // ── 시험: 없으면 등록 ──
-  let { data: source } = await db.from('sources').select('id')
-    .eq('kind', 'kice').eq('school_year', year).eq('exam', body.exam).maybeSingle()
-  if (!source) {
-    const ins = await db.from('sources').insert({ kind: 'kice', school_year: year, exam: body.exam }).select('id').single()
-    if (ins.error) return bad('시험을 등록하지 못했어요.', 500)
-    source = ins.data
-  }
+  const sid = (await sourceId(db, kind, year, body.exam, true))!
 
   // ── 문항: 있으면 정답이 같은지 확인, 없으면 새로 ──
   const { data: existing } = await db.from('problems').select('id, answers, answer_format')
-    .eq('source_id', source.id).eq('section', body.section).eq('number', number).maybeSingle()
+    .eq('source_id', sid).eq('section', body.section).eq('number', number).maybeSingle()
   let problemId: string
   if (existing) {
     const same = existing.answer_format === body.answerFormat
@@ -74,7 +74,7 @@ export const POST = safe(async (req: NextRequest, ctx: RouteContext<'/api/pendin
     problemId = existing.id
   } else {
     const ins = await db.from('problems').insert({
-      source_id: source.id, section: body.section, number,
+      source_id: sid, section: body.section, number,
       answer_format: body.answerFormat, answers, score: body.score ?? null, created_by: r.viewer.id,
     }).select('id').single()
     if (ins.error) return bad('문항을 등록하지 못했어요.', 500)
