@@ -28,7 +28,7 @@
 |---|---|
 | 무엇 | 평가원·교육청·사관학교·경찰대 기출을 학년도·시험·번호로 찾아 **손풀이 해설 사진**을 보는 사이트 |
 | 주소 | https://forest.linkademy.space |
-| 코드 | GitHub `min0ii/forest-math-bank` (비공개), `main` 브랜치 |
+| 코드 | GitHub `min0ii/forest-math-bank` (**공개**, 2026-12-09~), `main` 브랜치 |
 | 배포 | Vercel 프로젝트 **`forest-math-bank-fanx`** — `main`에 올리면 자동 배포 |
 | 문제 DB | Supabase 프로젝트 `btcfvtscmehifjyrvefo` (이 사이트 전용) |
 | 로그인 | Linkademy Supabase `avjlmhmwkogmvxmaqskv`의 계정 (전화번호 + 비밀번호) |
@@ -161,8 +161,9 @@ docs/                         설계·해설지 분석 문서. docs/drafts/의 S
 - 서버 클라이언트는 함수 안에서 만든다 (`bank()`처럼). 모듈 맨 위에서 `createClient`를 부르면 빌드가 깨질 수 있다.
 - 응답을 돌려준 뒤에 이어서 할 일이 있으면 `void`로 띄우지 말고 `after()`를 쓰고, 그 라우트에 `export const maxDuration = 60`.
   (`void`로 띄우면 Vercel이 응답 시점에 함수를 멈춰 작업이 중간에 끊긴다.)
-- 이 저장소는 **비공개**인데 Vercel은 무료(Hobby) 요금제라, 소유자가 아닌 사람이 올린 커밋은 배포가 막힐 수 있다.
-  막히면 PR로 올리고 소유자가 합치는 방식으로 한다.
+- 이 저장소는 **공개**다 (Vercel 무료 요금제는 비공개 저장소면 소유자 커밋만 배포하므로, 협업을 위해 2026-12-09 공개로 바꿈).
+  → **누구나 코드를 볼 수 있다. 비밀 키·DB 비밀번호·학생 정보를 코드·문서·커밋에 절대 넣지 않는다.** 키는 `.env.local`과 Vercel 환경 변수에만.
+  저장소를 다시 비공개로 돌리면 소유자가 아닌 사람의 커밋은 배포가 막힌다.
 - Vercel에 `forest-math-bank`(-fanx 없는 것)라는 프로젝트가 남아 있다면 환경 변수가 없는 중복 프로젝트다. 그 실패 메일은 무시해도 되고, 소유자가 지우면 된다.
 
 ## 9. 할 일 · 보류 (소유자와 다시 확인하고 시작)
