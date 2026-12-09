@@ -37,7 +37,8 @@ export const GET = safe(async (req: Request) => {
     const questionImages = await signedUrls(BUCKET_PROBLEM, problem.question_images ?? [])
     const solutions = await Promise.all((sols ?? []).map(async s => ({
       id: s.id, title: s.title, images: await signedUrls(BUCKET_SOLUTION, s.image_paths),
-      mine: !s.source_file && s.created_by === r.viewer.id, // 내가 웹에서 올린 해설 → 지울 수 있음
+      // 지울 수 있음: 내가 웹에서 올린 해설, 또는 관리자면 모든 해설
+      canDelete: r.viewer.isAdmin || (!s.source_file && s.created_by === r.viewer.id),
     })))
     return NextResponse.json({
       problem: {
